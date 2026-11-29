@@ -1,0 +1,17 @@
+Need matrix: [[7, 4, 3], [1, 2, 2], [6, 0, 0], [0, 1, 1], [4, 3, 1]]
+
+== Banker's safety algorithm ==
+P1: need=[1, 2, 2] <= work=[3, 3, 2] -> finishes
+P3: need=[0, 1, 1] <= work=[5, 3, 2] -> finishes
+P4: need=[4, 3, 1] <= work=[7, 4, 3] -> finishes
+P0: need=[7, 4, 3] <= work=[7, 4, 5] -> finishes
+P2: need=[6, 0, 0] <= work=[7, 5, 5] -> finishes
+SAFE state. Safe sequence: P1 -> P3 -> P4 -> P0 -> P2
+
+Request P1 [1, 0, 2]: GRANTED (state stays safe), safe sequence P1 -> P3 -> P4 -> P0 -> P2
+
+Request P4 [3, 3, 0]: DENIED - resources not available, P4 must wait
+
+Request P0 [0, 2, 0]: DENIED - granting would leave the system unsafe
+
+Deadlock detection: DEADLOCK among P1, P2, P3, P4

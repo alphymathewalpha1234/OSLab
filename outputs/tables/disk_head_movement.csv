@@ -1,0 +1,4 @@
+Queue,FCFS,SSTF,SCAN,C-SCAN,LOOK,C-LOOK
+Textbook queue,640,236,331,382,299,322
+Random 20 req (seed 7),1355,270,289,391,223,307
+Clustered near head,369,146,297,397,259,269

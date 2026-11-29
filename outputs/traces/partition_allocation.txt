@@ -1,0 +1,32 @@
+== first-fit ==
++---------+------+-------------+------------+----------------+
+| Process | Size | Placed in   | Part. size | Internal frag. |
++---------+------+-------------+------------+----------------+
+| P0      | 212  | partition 1 | 500        | 288            |
+| P1      | 417  | partition 4 | 600        | 183            |
+| P2      | 112  | partition 2 | 200        | 88             |
+| P3      | 426  | NOT PLACED  | -          | -              |
++---------+------+-------------+------------+----------------+
+Total internal fragmentation=559  Utilization=43.6%
+
+== best-fit ==
++---------+------+-------------+------------+----------------+
+| Process | Size | Placed in   | Part. size | Internal frag. |
++---------+------+-------------+------------+----------------+
+| P0      | 212  | partition 3 | 300        | 88             |
+| P1      | 417  | partition 1 | 500        | 83             |
+| P2      | 112  | partition 2 | 200        | 88             |
+| P3      | 426  | partition 4 | 600        | 174            |
++---------+------+-------------+------------+----------------+
+Total internal fragmentation=433  Utilization=68.6%
+
+== worst-fit ==
++---------+------+-------------+------------+----------------+
+| Process | Size | Placed in   | Part. size | Internal frag. |
++---------+------+-------------+------------+----------------+
+| P0      | 212  | partition 4 | 600        | 388            |
+| P1      | 417  | partition 1 | 500        | 83             |
+| P2      | 112  | partition 3 | 300        | 188            |
+| P3      | 426  | NOT PLACED  | -          | -              |
++---------+------+-------------+------------+----------------+
+Total internal fragmentation=659  Utilization=43.6%

@@ -1,0 +1,99 @@
+
+--- OSLab - Main menu ---
+  1) CPU scheduling
+  2) Memory management
+  3) Deadlock (Banker's)
+  4) Storage (disk + files)
+  5) Run full analysis (tables and charts)
+  6) System info (Bash)
+  7) Activity-log summary (Bash)
+  0) Exit
+Choose:   Please pick one of: 0, 1, 2, 3, 4, 5, 6, 7
+Choose: 
+--- CPU scheduling ---
+  1) Use the dataset
+  2) Enter values manually
+  0) Back
+Choose: Number of processes (1-20):   Invalid input: Number of processes (1-20) must be an integer, got 'abc'. Please try again.
+Number of processes (1-20):   P1: arrival burst [priority]:   Invalid input: P1 burst must be >= 1, got 0. Please try again.
+  P1: arrival burst [priority]: Time quantum:   Invalid input: time quantum must be >= 1, got 0. Please try again.
+Time quantum: 
+== FCFS ==
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 5     | 5          | 5   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Gantt chart:
+|  P1 |
+0     5
+Avg waiting=0.0  Avg turnaround=5.0  Avg response=0.0  Context switches=0
+
+== SJF ==
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 5     | 5          | 5   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Gantt chart:
+|  P1 |
+0     5
+Avg waiting=0.0  Avg turnaround=5.0  Avg response=0.0  Context switches=0
+
+== SRTF ==
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 5     | 5          | 5   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Gantt chart:
+|  P1 |
+0     5
+Avg waiting=0.0  Avg turnaround=5.0  Avg response=0.0  Context switches=0
+
+== RR(q=2) ==
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 5     | 5          | 5   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Gantt chart:
+|  P1 |
+0     5
+Avg waiting=0.0  Avg turnaround=5.0  Avg response=0.0  Context switches=0
+
+== PRIORITY ==
++-----+---------+-------+------------+-----+---------+----------+
+| PID | Arrival | Burst | Completion | TAT | Waiting | Response |
++-----+---------+-------+------------+-----+---------+----------+
+| P1  | 0       | 5     | 5          | 5   | 0       | 0        |
++-----+---------+-------+------------+-----+---------+----------+
+Gantt chart:
+|  P1 |
+0     5
+Avg waiting=0.0  Avg turnaround=5.0  Avg response=0.0  Context switches=0
+
+Comparison
++-----------+----------+---------+--------------+--------------+
+| Algorithm | Avg wait | Avg TAT | Avg response | Ctx switches |
++-----------+----------+---------+--------------+--------------+
+| FCFS      | 0.0      | 5.0     | 0.0          | 0            |
+| SJF       | 0.0      | 5.0     | 0.0          | 0            |
+| SRTF      | 0.0      | 5.0     | 0.0          | 0            |
+| RR(q=2)   | 0.0      | 5.0     | 0.0          | 0            |
+| PRIORITY  | 0.0      | 5.0     | 0.0          | 0            |
++-----------+----------+---------+--------------+--------------+
+
+--- OSLab - Main menu ---
+  1) CPU scheduling
+  2) Memory management
+  3) Deadlock (Banker's)
+  4) Storage (disk + files)
+  5) Run full analysis (tables and charts)
+  6) System info (Bash)
+  7) Activity-log summary (Bash)
+  0) Exit
+Choose: Goodbye.
+--- bad dataset run ---
+Error: dataset file not found: data/does_not_exist.json
+exit code: 2

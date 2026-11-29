@@ -1,0 +1,37 @@
+2026-11-29 13:00:14 | INFO | DATASET loaded /home/claude/OSLab/data/sample_input.json
+2026-11-29 13:00:14 | INFO | SCHEDULING 5 processes, quantum=4, only=None
+2026-11-29 13:00:14 | INFO | PAGING 20 refs, frames=3
+2026-11-29 13:00:14 | INFO | ALLOCATION partitions=[100, 500, 200, 300, 600] processes=[212, 417, 112, 426]
+2026-11-29 13:00:14 | INFO | DEADLOCK banker n=5 requests=3
+2026-11-29 13:00:14 | INFO | DISK queue=8 head=53 cylinders=200
+2026-11-29 13:00:14 | INFO | FILES total_blocks=24 files=3
+2026-11-29 13:00:15 | INFO | AUTO run completed
+2026-11-29 13:00:15 | INFO | DATASET loaded /home/claude/OSLab/data/sample_input.json
+2026-11-29 13:00:15 | INFO | SESSION started
+2026-11-29 13:00:15 | WARNING | MENU invalid choice '9'
+2026-11-29 13:00:15 | INFO | MENU choice=1
+2026-11-29 13:00:15 | ERROR | VALIDATION int: Number of processes (1-20) must be an integer, got 'abc'
+2026-11-29 13:00:15 | ERROR | VALIDATION process: P1 burst must be >= 1, got 0
+2026-11-29 13:00:15 | ERROR | VALIDATION quantum: time quantum must be >= 1, got 0
+2026-11-29 13:00:15 | INFO | SCHEDULING 1 processes, quantum=2, only=None
+2026-11-29 13:00:15 | INFO | MENU choice=0
+2026-11-29 13:00:15 | INFO | SESSION ended
+2026-11-29 13:00:15 | ERROR | STARTUP dataset file not found: data/does_not_exist.json
+2026-11-29 03:11:49 | INFO | DATASET loaded C:\Users\HP\Downloads\OSLab\data\sample_input.json
+2026-11-29 03:11:49 | INFO | SCHEDULING 5 processes, quantum=4, only=None
+2026-11-29 03:11:49 | INFO | PAGING 20 refs, frames=3
+2026-11-29 03:11:49 | INFO | ALLOCATION partitions=[100, 500, 200, 300, 600] processes=[212, 417, 112, 426]
+2026-11-29 03:11:49 | INFO | DEADLOCK banker n=5 requests=3
+2026-11-29 03:11:49 | INFO | DISK queue=8 head=53 cylinders=200
+2026-11-29 03:11:49 | INFO | FILES total_blocks=24 files=3
+2026-11-29 03:11:52 | INFO | AUTO run completed
+2026-11-29 03:17:01 | INFO | DATASET loaded C:\Users\HP\Downloads\OSLab\data\sample_input.json
+2026-11-29 03:17:01 | INFO | SESSION started
+2026-11-29 03:17:01 | INFO | MENU choice=1
+2026-11-29 03:17:01 | INFO | SCHEDULING 5 processes, quantum=4, only=None
+2026-11-29 03:17:01 | INFO | MENU choice=0
+2026-11-29 03:17:01 | INFO | SESSION ended
+2026-11-29 03:18:10 | INFO | DATASET loaded C:\Users\HP\Downloads\OSLab\data\sample_input.json
+2026-11-29 03:18:10 | INFO | SESSION started
+2026-11-29 03:19:21 | INFO | MENU choice=2
+2026-11-29 03:19:39 | INFO | ALLOCATION partitions=[100, 500, 200, 300, 600] processes=[212, 417, 112, 426]

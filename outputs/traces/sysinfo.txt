@@ -1,0 +1,7 @@
+Host         : vm
+Kernel       : Linux 6.18.44-fc-v880
+CPU cores    : 2
+Load average : 0.25 0.07 0.02
+Memory (MB)  : total=8023 used=505 free=7518 (6.3% used)
+Disk (/)     : size=252G used=13G avail=31G (29% used)
+Uptime (s)   : 328.02

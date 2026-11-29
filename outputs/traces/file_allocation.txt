@@ -1,0 +1,36 @@
+Disk of 24 blocks. Bitmap before (1=used): 001100000011100000100000
+
+Free list (start,length): (0,2), (4,6), (13,5), (19,5)
+
+== contiguous allocation ==
++------------+---------------------------+
+| File       | Blocks                    |
++------------+---------------------------+
+| notes.txt  | start=4 len=4             |
+| photo.png  | start=13 len=5            |
+| report.doc | FAILED - not enough space |
++------------+---------------------------+
+Bitmap (1=used): 001111110011111111100000
+Free blocks=9  Largest free run=5  External fragmentation=4
+
+== linked allocation ==
++------------+-------------------------------------+
+| File       | Blocks                              |
++------------+-------------------------------------+
+| notes.txt  | 0 -> 1 -> 4 -> 5 -> nil             |
+| report.doc | 6 -> 7 -> 8 -> 9 -> 13 -> 14 -> nil |
+| photo.png  | 15 -> 16 -> 17 -> 19 -> 20 -> nil   |
++------------+-------------------------------------+
+Bitmap (1=used): 111111111111111111111000
+Free blocks=3  Largest free run=3  External fragmentation=0
+
+== indexed allocation ==
++------------+-------------------------------------+
+| File       | Blocks                              |
++------------+-------------------------------------+
+| notes.txt  | index=0 data=[1, 4, 5, 6]           |
+| report.doc | index=7 data=[8, 9, 13, 14, 15, 16] |
+| photo.png  | index=17 data=[19, 20, 21, 22, 23]  |
++------------+-------------------------------------+
+Bitmap (1=used): 111111111111111111111111
+Free blocks=0  Largest free run=0  External fragmentation=0

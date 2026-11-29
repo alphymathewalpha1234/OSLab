@@ -1,0 +1,13 @@
+Log file : scripts/../logs/activity.log
+Entries  : 19
+INFO     : 14
+WARNING  : 1
+ERROR    : 4
+Most frequent actions:
+  VALIDATION   3
+  MENU         3
+  SESSION      2
+  SCHEDULING   2
+  DATASET      2
+Last error:
+2026-11-29 13:00:15 | ERROR | STARTUP dataset file not found: data/does_not_exist.json
